@@ -1,0 +1,1453 @@
+{
+  "company": {
+    "name": "NexMart",
+    "tagline": "Shop Smarter. Live Better.",
+    "description": "NexMart is your one-stop destination for premium products across every category. We deliver quality, style, and value — straight to your door.",
+    "email": "support@nexmart.com",
+    "phone": "+1 (800) 639-2780",
+    "address": "450 Market Street, Suite 900, San Francisco, CA 94105",
+    "socials": {
+      "instagram": "https://instagram.com/nexmart",
+      "twitter": "https://twitter.com/nexmart",
+      "facebook": "https://facebook.com/nexmart",
+      "youtube": "https://youtube.com/nexmart"
+    },
+    "policies": {
+      "freeShippingThreshold": 59,
+      "returnDays": 30,
+      "warranty": "1 Year"
+    }
+  },
+  "banners": [
+    {
+      "id": "b1",
+      "title": "New Season,\nNew Arrivals",
+      "subtitle": "Discover the latest trends across all categories with up to 40% off",
+      "cta": "Shop Now",
+      "ctaLink": "/products",
+      "badge": "Summer 2025",
+      "image": "https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?w=1400&q=80",
+      "theme": "dark",
+      "bg": "from-violet-900 via-purple-800 to-indigo-900"
+    },
+    {
+      "id": "b2",
+      "title": "Premium Tech\nEssentials",
+      "subtitle": "The best gadgets and accessories for your connected life",
+      "cta": "Explore Tech",
+      "ctaLink": "/products?category=Electronics",
+      "badge": "Just Dropped",
+      "image": "https://images.unsplash.com/photo-1498049794561-7780e7231661?w=1400&q=80",
+      "theme": "dark",
+      "bg": "from-violet-900 via-purple-800 to-indigo-900"
+    },
+    {
+      "id": "b3",
+      "title": "Style That\nSpeaks",
+      "subtitle": "Curated fashion picks for every occasion and lifestyle",
+      "cta": "Shop Fashion",
+      "ctaLink": "/products?category=Fashion",
+      "badge": "Trending",
+      "image": "https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?w=1400&q=80",
+      "theme": "dark",
+      "bg": "from-violet-900 via-purple-800 to-indigo-900"
+    }
+  ],
+  "promotions": [
+    {
+      "id": "promo1",
+      "title": "Flash Sale",
+      "subtitle": "Up to 60% off on select items",
+      "discount": "60% OFF",
+      "image": "https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=600&q=80",
+      "bg": "from-orange-500 to-red-500",
+      "link": "/products?sort=discount",
+      "expires": "2025-08-31T23:59:59"
+    },
+    {
+      "id": "promo2",
+      "title": "Free Shipping",
+      "subtitle": "On all orders over $59",
+      "discount": "FREE",
+      "image": "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=600&q=80",
+      "bg": "from-blue-500 to-indigo-600",
+      "link": "/products",
+      "expires": "2026-12-31T23:59:59"
+    },
+    {
+      "id": "promo3",
+      "title": "New Member Deal",
+      "subtitle": "Get 15% off your first order",
+      "discount": "15% OFF",
+      "image": "https://images.unsplash.com/photo-1512909006721-3d6018887383?w=600&q=80",
+      "bg": "from-emerald-500 to-teal-600",
+      "link": "/signup",
+      "expires": "2026-12-31T23:59:59"
+    },
+    {
+      "id": "promo4",
+      "title": "Bundle & Save",
+      "subtitle": "Buy 2, get the 3rd at 50% off",
+      "discount": "50% OFF",
+      "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&q=80",
+      "bg": "from-purple-500 to-pink-500",
+      "link": "/products",
+      "expires": "2025-09-15T23:59:59"
+    }
+  ],
+  "categories": [
+    {
+      "id": "electronics",
+      "name": "Electronics",
+      "slug": "electronics",
+      "icon": "📱",
+      "image": "https://images.unsplash.com/photo-1498049794561-7780e7231661?w=400&q=80",
+      "count": 48
+    },
+    {
+      "id": "fashion",
+      "name": "Fashion",
+      "slug": "fashion",
+      "icon": "👗",
+      "image": "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=400&q=80",
+      "count": 62
+    },
+    {
+      "id": "home",
+      "name": "Home & Living",
+      "slug": "home",
+      "icon": "🛋️",
+      "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=400&q=80",
+      "count": 35
+    },
+    {
+      "id": "sports",
+      "name": "Sports",
+      "slug": "sports",
+      "icon": "⚽",
+      "image": "https://images.unsplash.com/photo-1579952363873-27f3bade9f55?w=400&q=80",
+      "count": 29
+    },
+    {
+      "id": "books",
+      "name": "Books",
+      "slug": "books",
+      "icon": "📚",
+      "image": "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?w=400&q=80",
+      "count": 41
+    },
+    {
+      "id": "beauty",
+      "name": "Beauty",
+      "slug": "beauty",
+      "icon": "💄",
+      "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=400&q=80",
+      "count": 33
+    },
+    {
+      "id": "toys",
+      "name": "Toys & Kids",
+      "slug": "toys",
+      "icon": "🧸",
+      "image": "https://images.unsplash.com/photo-1558060370-d644479cb6f7?w=400&q=80",
+      "count": 22
+    },
+    {
+      "id": "automotive",
+      "name": "Automotive",
+      "slug": "automotive",
+      "icon": "🚗",
+      "image": "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=400&q=80",
+      "count": 18
+    }
+  ],
+  "products": [
+    {
+      "id": "p1",
+      "title": "Sony WH-1000XM5 Wireless Headphones",
+      "slug": "sony-wh1000xm5-wireless-headphones",
+      "category": "electronics",
+      "brand": "Sony",
+      "price": 349.99,
+      "originalPrice": 429.99,
+      "discount": 19,
+      "stock": 24,
+      "sku": "SNY-WH1000XM5-BLK",
+      "rating": 4.8,
+      "reviewCount": 2341,
+      "sold": 5820,
+      "isNew": false,
+      "isFeatured": true,
+      "isBestseller": true,
+      "tags": ["headphones", "wireless", "noise-cancelling", "premium"],
+      "images": [
+        "https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?w=600&q=80",
+        "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&q=80",
+        "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=600&q=80"
+      ],
+      "description": "Industry-leading noise cancellation with the new Integrated Processor V1. Crystal clear hands-free calling with four beamforming microphones and AI-based noise reduction. Enjoy up to 30 hours of battery life with quick charge.",
+      "features": [
+        "30-hour battery",
+        "Industry-leading ANC",
+        "Multipoint connection",
+        "Speak-to-Chat",
+        "Hi-Res Audio"
+      ],
+      "colors": ["Black", "Silver", "Midnight Blue"],
+      "sizes": [],
+      "reviews": [
+        {
+          "id": "r1",
+          "user": "Alex M.",
+          "avatar": "AM",
+          "rating": 5,
+          "title": "Best headphones I've ever owned",
+          "comment": "Incredible noise cancellation. I can wear these on a plane and hear nothing. Sound quality is exceptional with rich bass and crisp highs.",
+          "date": "2025-06-12",
+          "helpful": 142
+        },
+        {
+          "id": "r2",
+          "user": "Sarah K.",
+          "avatar": "SK",
+          "rating": 5,
+          "title": "Worth every penny",
+          "comment": "Battery life is amazing. Comfortable for long sessions. The speak-to-chat feature is brilliant.",
+          "date": "2025-05-28",
+          "helpful": 89
+        },
+        {
+          "id": "r3",
+          "user": "Jake R.",
+          "avatar": "JR",
+          "rating": 4,
+          "title": "Great but pricey",
+          "comment": "Sound quality is top notch. ANC is the best on market. Slightly expensive but you get what you pay for.",
+          "date": "2025-05-14",
+          "helpful": 56
+        }
+      ],
+      "badge": "Best Seller",
+      "specs": null
+    },
+    {
+      "id": "p2",
+      "title": "Apple MacBook Air M3 13-inch",
+      "slug": "apple-macbook-air-m3-13",
+      "category": "electronics",
+      "brand": "Apple",
+      "price": 1099,
+      "originalPrice": 1099,
+      "discount": 0,
+      "stock": 10,
+      "sku": "APL-MBA-M3-13-SLV",
+      "rating": 4.9,
+      "reviewCount": 1876,
+      "sold": 3210,
+      "isNew": true,
+      "isFeatured": true,
+      "isBestseller": true,
+      "tags": ["laptop", "apple", "m3", "macbook"],
+      "images": [
+        "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=600&q=80",
+        "https://images.unsplash.com/photo-1611186871525-9a56a5e0cbce?w=600&q=80"
+      ],
+      "description": "MacBook Air with the powerful M3 chip delivers blazing performance in a stunningly thin design. With up to 18 hours of battery life and a brilliant Liquid Retina display, it's the world's best consumer laptop.",
+      "features": [
+        "Apple M3 chip",
+        "18-hour battery",
+        "Liquid Retina display",
+        "MagSafe charging",
+        "1080p FaceTime HD camera"
+      ],
+      "colors": ["Silver", "Starlight", "Midnight", "Space Gray"],
+      "sizes": ["256GB", "512GB", "1TB"],
+      "reviews": [
+        {
+          "id": "r4",
+          "user": "Priya S.",
+          "avatar": "PS",
+          "rating": 5,
+          "title": "Absolutely stunning machine",
+          "comment": "The M3 chip is incredibly fast. Battery lasts all day easily. The display is gorgeous. Best laptop on the market.",
+          "date": "2025-07-01",
+          "helpful": 201
+        },
+        {
+          "id": "r5",
+          "user": "Tom W.",
+          "avatar": "TW",
+          "rating": 5,
+          "title": "Upgrade from M1 — worth it",
+          "comment": "Noticeably faster. Runs cool. Build quality is flawless. macOS is just a joy to use.",
+          "date": "2025-06-22",
+          "helpful": 134
+        }
+      ],
+      "badge": "Best Seller",
+      "specs": null
+    },
+    {
+      "id": "p3",
+      "title": "Samsung 65\" 4K QLED Smart TV",
+      "slug": "samsung-65-4k-qled-smart-tv",
+      "category": "electronics",
+      "brand": "Samsung",
+      "price": 849.99,
+      "originalPrice": 1199.99,
+      "discount": 29,
+      "stock": 7,
+      "sku": "SAM-QN65Q80C",
+      "rating": 4.7,
+      "reviewCount": 987,
+      "sold": 1540,
+      "isNew": false,
+      "isFeatured": true,
+      "isBestseller": false,
+      "tags": ["tv", "4k", "qled", "samsung", "smart-tv"],
+      "images": [
+        "https://images.unsplash.com/photo-1593359677879-a4bb92f4834c?w=600&q=80",
+        "https://images.unsplash.com/photo-1509281373149-e957c6296406?w=600&q=80"
+      ],
+      "description": "Quantum Dot technology delivers 100% color volume, while the Neural Quantum Processor 4K uses AI to upscale everything you watch to 4K resolution. The Quantum HDR provides a lifelike picture.",
+      "features": [
+        "QLED 4K",
+        "Neural Quantum Processor",
+        "120Hz refresh",
+        "Alexa & Google built-in",
+        "Gaming Hub"
+      ],
+      "colors": ["Black"],
+      "sizes": ["55\"", "65\"", "75\"", "85\""],
+      "reviews": [
+        {
+          "id": "r6",
+          "user": "Dana L.",
+          "avatar": "DL",
+          "rating": 5,
+          "title": "Picture quality is unreal",
+          "comment": "Colors are vivid and accurate. Gaming mode reduces lag considerably. Smart TV features are intuitive.",
+          "date": "2025-06-18",
+          "helpful": 88
+        }
+      ],
+      "badge": null,
+      "specs": null
+    },
+    {
+      "id": "p4",
+      "title": "Nike Air Max 270 Sneakers",
+      "slug": "nike-air-max-270-sneakers",
+      "category": "fashion",
+      "brand": "Nike",
+      "price": 119.99,
+      "originalPrice": 119.99,
+      "discount": 0,
+      "stock": 45,
+      "sku": "NK-AM270-WHT-BLK",
+      "rating": 4.6,
+      "reviewCount": 3421,
+      "sold": 8901,
+      "isNew": false,
+      "isFeatured": true,
+      "isBestseller": true,
+      "tags": ["sneakers", "nike", "running", "casual"],
+      "images": [
+        "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&q=80",
+        "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=600&q=80",
+        "https://images.unsplash.com/photo-1515955656352-a1fa3ffcd111?w=600&q=80"
+      ],
+      "description": "The Nike Air Max 270 delivers a look inspired by the Air Max 93 and Air Max 180. It features Nike's biggest heel Air unit yet for a super-soft ride that feels as good as it looks.",
+      "features": [
+        "Max Air 270 unit",
+        "Knit upper",
+        "Foam midsole",
+        "Rubber waffle outsole",
+        "Pull tab at heel"
+      ],
+      "colors": ["White/Black", "Triple Black", "Volt", "University Red"],
+      "sizes": ["7", "7.5", "8", "8.5", "9", "9.5", "10", "10.5", "11", "12"],
+      "reviews": [
+        {
+          "id": "r7",
+          "user": "Mike T.",
+          "avatar": "MT",
+          "rating": 5,
+          "title": "Comfortable all day",
+          "comment": "Wore these for a 10 hour shift. Feet didn't hurt once. Amazing cushioning.",
+          "date": "2025-07-05",
+          "helpful": 211
+        },
+        {
+          "id": "r8",
+          "user": "Lisa C.",
+          "avatar": "LC",
+          "rating": 4,
+          "title": "Great style, runs slightly big",
+          "comment": "Love the look. I'd recommend going half a size down. Very comfortable once broken in.",
+          "date": "2025-06-29",
+          "helpful": 145
+        }
+      ],
+      "badge": "Best Seller",
+      "specs": null
+    },
+    {
+      "id": "p5",
+      "title": "Levi's 511 Slim Fit Jeans",
+      "slug": "levis-511-slim-fit-jeans",
+      "category": "fashion",
+      "brand": "Levi's",
+      "price": 59.99,
+      "originalPrice": 79.99,
+      "discount": 25,
+      "stock": 88,
+      "sku": "LVS-511-IND-32x32",
+      "rating": 4.5,
+      "reviewCount": 5621,
+      "sold": 14200,
+      "isNew": false,
+      "isFeatured": false,
+      "isBestseller": true,
+      "tags": ["jeans", "denim", "slim-fit", "levi's"],
+      "images": [
+        "https://images.unsplash.com/photo-1542272604-787c3835535d?w=600&q=80",
+        "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=600&q=80"
+      ],
+      "description": "The 511 Slim is a versatile everyday jean. Sits below the waist with a slim fit through the thigh and a narrow leg opening. Made with stretch for comfort.",
+      "features": [
+        "Slim fit",
+        "Stretch denim",
+        "5-pocket design",
+        "Zip fly",
+        "Machine washable"
+      ],
+      "colors": ["Indigo", "Black", "Dark Wash", "Light Wash"],
+      "sizes": [
+        "28x30",
+        "30x30",
+        "30x32",
+        "32x30",
+        "32x32",
+        "34x30",
+        "34x32",
+        "36x32"
+      ],
+      "reviews": [
+        {
+          "id": "r9",
+          "user": "Chris B.",
+          "avatar": "CB",
+          "rating": 5,
+          "title": "Perfect fit every time",
+          "comment": "Levi's 511 is my go-to jean. Fits perfectly slim without being too tight. Durable and stylish.",
+          "date": "2025-06-10",
+          "helpful": 312
+        }
+      ],
+      "badge": "Best Seller",
+      "specs": null
+    },
+    {
+      "id": "p6",
+      "title": "Dyson V15 Detect Vacuum",
+      "slug": "dyson-v15-detect-vacuum",
+      "category": "home",
+      "brand": "Dyson",
+      "price": 649.99,
+      "originalPrice": 649.99,
+      "discount": 0,
+      "stock": 15,
+      "sku": "DYS-V15-DET-GOLD",
+      "rating": 4.8,
+      "reviewCount": 1123,
+      "sold": 2800,
+      "isNew": false,
+      "isFeatured": true,
+      "isBestseller": false,
+      "tags": ["vacuum", "dyson", "cordless", "cleaning"],
+      "images": [
+        "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80",
+        "https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=600&q=80"
+      ],
+      "description": "Dyson's most powerful, most intelligent cordless vacuum. The laser reveals microscopic dust on hard floors. The piezo sensor counts and measures particles to show you what you're picking up.",
+      "features": [
+        "Laser Dust Detection",
+        "HEPA filtration",
+        "60-min battery",
+        "LCD display",
+        "Anti-tangle comb"
+      ],
+      "colors": ["Gold/Nickel", "Prussian Blue/Rich Copper"],
+      "sizes": [],
+      "reviews": [
+        {
+          "id": "r10",
+          "user": "Hannah G.",
+          "avatar": "HG",
+          "rating": 5,
+          "title": "Life changing vacuum",
+          "comment": "I never knew how dirty my floors were until I used the laser feature. Picks up everything. Worth the investment.",
+          "date": "2025-05-30",
+          "helpful": 178
+        }
+      ],
+      "badge": null,
+      "specs": null
+    },
+    {
+      "id": "p7",
+      "title": "Instant Pot Duo 7-in-1 Electric Pressure Cooker",
+      "slug": "instant-pot-duo-7-in-1",
+      "category": "home",
+      "brand": "Instant Pot",
+      "price": 79.95,
+      "originalPrice": 99.95,
+      "discount": 20,
+      "stock": 60,
+      "sku": "IP-DUO-6QT-7IN1",
+      "rating": 4.7,
+      "reviewCount": 8932,
+      "sold": 24500,
+      "isNew": false,
+      "isFeatured": false,
+      "isBestseller": true,
+      "tags": ["kitchen", "pressure-cooker", "instant-pot", "cooking"],
+      "images": [
+        "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&q=80",
+        "https://images.unsplash.com/photo-1565299507177-b0ac66763828?w=600&q=80"
+      ],
+      "description": "7-in-1 multi-cooker: pressure cooker, slow cooker, rice cooker, steamer, sauté pan, yogurt maker, and warmer. Cooks up to 70% faster than traditional cooking.",
+      "features": [
+        "7 cooking modes",
+        "6-quart capacity",
+        "Stainless steel inner pot",
+        "Delay start",
+        "Easy-seal lid"
+      ],
+      "colors": ["Stainless Steel"],
+      "sizes": ["3QT", "6QT", "8QT"],
+      "reviews": [
+        {
+          "id": "r11",
+          "user": "Rachel M.",
+          "avatar": "RM",
+          "rating": 5,
+          "title": "Use it every single day",
+          "comment": "Replaced my slow cooker, rice cooker, and steamer. Makes amazing soups, beans, and rice in a fraction of the time.",
+          "date": "2025-06-15",
+          "helpful": 420
+        }
+      ],
+      "badge": "Best Seller",
+      "specs": null
+    },
+    {
+      "id": "p8",
+      "title": "Adidas Ultraboost 23 Running Shoes",
+      "slug": "adidas-ultraboost-23",
+      "category": "sports",
+      "brand": "Adidas",
+      "price": 159.99,
+      "originalPrice": 159.99,
+      "discount": 0,
+      "stock": 32,
+      "sku": "ADS-UB23-WHT-10",
+      "rating": 4.7,
+      "reviewCount": 2100,
+      "sold": 6320,
+      "isNew": true,
+      "isFeatured": true,
+      "isBestseller": false,
+      "tags": ["running", "adidas", "ultraboost", "performance"],
+      "images": [
+        "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=600&q=80",
+        "https://images.unsplash.com/photo-1556048219-bb6978360b84?w=600&q=80"
+      ],
+      "description": "The Ultraboost 23 offers our best energy return yet with a full-length BOOST midsole and a PRIMEKNIT+ upper that adapts to your foot during every stride.",
+      "features": [
+        "BOOST midsole",
+        "PRIMEKNIT+ upper",
+        "Continental rubber outsole",
+        "Linear Energy Push system",
+        "Stretchweb outsole"
+      ],
+      "colors": ["Cloud White", "Core Black", "Solar Red"],
+      "sizes": ["7", "7.5", "8", "8.5", "9", "9.5", "10", "10.5", "11", "12"],
+      "reviews": [
+        {
+          "id": "r12",
+          "user": "Jordan P.",
+          "avatar": "JP",
+          "rating": 5,
+          "title": "Best running shoes ever",
+          "comment": "These feel like running on clouds. My marathon time improved by 8 minutes. Can't recommend them enough.",
+          "date": "2025-07-08",
+          "helpful": 267
+        }
+      ],
+      "badge": "New Arrival",
+      "specs": null
+    },
+    {
+      "id": "p9",
+      "title": "Atomic Habits by James Clear",
+      "slug": "atomic-habits-james-clear",
+      "category": "books",
+      "brand": "Avery Publishing",
+      "price": 16.99,
+      "originalPrice": 27,
+      "discount": 37,
+      "stock": 200,
+      "sku": "BK-ATOMHAB-HC",
+      "rating": 4.9,
+      "reviewCount": 12540,
+      "sold": 48000,
+      "isNew": false,
+      "isFeatured": false,
+      "isBestseller": true,
+      "tags": ["self-help", "habits", "productivity", "bestseller"],
+      "images": [
+        "https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=600&q=80",
+        "https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=600&q=80"
+      ],
+      "description": "A revolutionary guide to making good habits, breaking bad ones, and getting 1% better every day. Tiny changes, remarkable results.",
+      "features": [
+        "New York Times Bestseller",
+        "Hardcover",
+        "320 pages",
+        "Illustrated",
+        "International edition"
+      ],
+      "colors": [],
+      "sizes": ["Paperback", "Hardcover", "Kindle"],
+      "reviews": [
+        {
+          "id": "r13",
+          "user": "Emma D.",
+          "avatar": "ED",
+          "rating": 5,
+          "title": "Changed my life",
+          "comment": "The most practical book I've ever read on behavior change. Implemented the techniques and saw results within weeks.",
+          "date": "2025-06-20",
+          "helpful": 892
+        }
+      ],
+      "badge": "Best Seller",
+      "specs": null
+    },
+    {
+      "id": "p10",
+      "title": "The Psychology of Money",
+      "slug": "psychology-of-money-morgan-housel",
+      "category": "books",
+      "brand": "Harriman House",
+      "price": 14.99,
+      "originalPrice": 14.99,
+      "discount": 0,
+      "stock": 150,
+      "sku": "BK-PSYMONEY-PB",
+      "rating": 4.8,
+      "reviewCount": 7831,
+      "sold": 29000,
+      "isNew": false,
+      "isFeatured": false,
+      "isBestseller": true,
+      "tags": ["finance", "money", "investing", "bestseller"],
+      "images": [
+        "https://images.unsplash.com/photo-1589998059171-988d887df646?w=600&q=80"
+      ],
+      "description": "Timeless lessons on wealth, greed, and happiness. Morgan Housel shares 19 short stories exploring the strange ways people think about money.",
+      "features": [
+        "WSJ Bestseller",
+        "Paperback",
+        "256 pages",
+        "Financial wisdom",
+        "Easy to read"
+      ],
+      "colors": [],
+      "sizes": ["Paperback", "Hardcover", "Kindle", "Audiobook"],
+      "reviews": [
+        {
+          "id": "r14",
+          "user": "Nathan B.",
+          "avatar": "NB",
+          "rating": 5,
+          "title": "Everyone should read this",
+          "comment": "Completely reframed how I think about money and investing. Beautifully written and insightful.",
+          "date": "2025-06-05",
+          "helpful": 567
+        }
+      ],
+      "badge": "Best Seller",
+      "specs": null
+    },
+    {
+      "id": "p11",
+      "title": "Charlotte Tilbury Pillow Talk Lip Kit",
+      "slug": "charlotte-tilbury-pillow-talk-lip-kit",
+      "category": "beauty",
+      "brand": "Charlotte Tilbury",
+      "price": 68,
+      "originalPrice": 85,
+      "discount": 20,
+      "stock": 40,
+      "sku": "CT-PTLK-001",
+      "rating": 4.8,
+      "reviewCount": 3201,
+      "sold": 9100,
+      "isNew": false,
+      "isFeatured": true,
+      "isBestseller": true,
+      "tags": ["lipstick", "beauty", "makeup", "charlotte-tilbury"],
+      "images": [
+        "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=600&q=80",
+        "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=600&q=80"
+      ],
+      "description": "The iconic Pillow Talk lip kit includes the legendary matte revolution lipstick and matching lip liner in the universally flattering rose-pink-nude shade.",
+      "features": [
+        "Matte Revolution Lipstick",
+        "Matching Lip Liner",
+        "12-hour wear",
+        "Hyaluronic Acid formula",
+        "Vegan formula"
+      ],
+      "colors": ["Pillow Talk", "Pillow Talk Medium", "Pillow Talk Intense"],
+      "sizes": [],
+      "reviews": [
+        {
+          "id": "r15",
+          "user": "Olivia R.",
+          "avatar": "OR",
+          "rating": 5,
+          "title": "My everyday lip combo",
+          "comment": "Absolutely stunning color that works on everyone. Lasts all day without drying out lips. A must-have.",
+          "date": "2025-06-28",
+          "helpful": 401
+        }
+      ],
+      "badge": "Best Seller",
+      "specs": null
+    },
+    {
+      "id": "p12",
+      "title": "LEGO Technic Bugatti Chiron",
+      "slug": "lego-technic-bugatti-chiron",
+      "category": "toys",
+      "brand": "LEGO",
+      "price": 299.99,
+      "originalPrice": 299.99,
+      "discount": 0,
+      "stock": 18,
+      "sku": "LGO-TECH-BUGATTI-42083",
+      "rating": 4.9,
+      "reviewCount": 2876,
+      "sold": 4300,
+      "isNew": false,
+      "isFeatured": true,
+      "isBestseller": false,
+      "tags": ["lego", "technic", "bugatti", "collectible", "18+"],
+      "images": [
+        "https://images.unsplash.com/photo-1587654780291-39c9404d746b?w=600&q=80",
+        "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80"
+      ],
+      "description": "Celebrate the greatest supercar of the modern era with this strikingly detailed 1:8 scale replica of the Bugatti Chiron. 3,599 pieces with a functional W16 engine.",
+      "features": [
+        "3,599 pieces",
+        "1:8 scale",
+        "Working W16 engine",
+        "Rear spoiler deploys",
+        "For ages 18+"
+      ],
+      "colors": ["Blue/Black", "Grey/Orange"],
+      "sizes": [],
+      "reviews": [
+        {
+          "id": "r16",
+          "user": "Felix H.",
+          "avatar": "FH",
+          "rating": 5,
+          "title": "A masterpiece of engineering",
+          "comment": "Took 3 weeks to build. Every detail is incredible. The working transmission and spoiler are jaw-dropping. Worth every penny.",
+          "date": "2025-06-08",
+          "helpful": 334
+        }
+      ],
+      "badge": null,
+      "specs": null
+    },
+    {
+      "id": "p13",
+      "title": "Garmin Forerunner 265 GPS Watch",
+      "slug": "garmin-forerunner-265-gps-watch",
+      "category": "sports",
+      "brand": "Garmin",
+      "price": 349.99,
+      "originalPrice": 449.99,
+      "discount": 22,
+      "stock": 20,
+      "sku": "GRM-FR265-BLK-GRN",
+      "rating": 4.7,
+      "reviewCount": 891,
+      "sold": 2100,
+      "isNew": true,
+      "isFeatured": false,
+      "isBestseller": false,
+      "tags": ["smartwatch", "garmin", "running", "gps", "fitness"],
+      "images": [
+        "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&q=80",
+        "https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?w=600&q=80"
+      ],
+      "description": "A multisport GPS running watch with an AMOLED display, race predictor, and daily training readiness score to help you get the most from your workouts.",
+      "features": [
+        "AMOLED display",
+        "13-day battery",
+        "Race predictor",
+        "Training readiness",
+        "Health snapshot"
+      ],
+      "colors": ["Black/Green", "White/Light Blue", "Black/Red"],
+      "sizes": ["42mm", "46mm"],
+      "reviews": [
+        {
+          "id": "r17",
+          "user": "Kevin S.",
+          "avatar": "KS",
+          "rating": 5,
+          "title": "Perfect running companion",
+          "comment": "The training readiness score is a game changer. AMOLED screen is gorgeous and easy to read in sunlight.",
+          "date": "2025-07-02",
+          "helpful": 145
+        }
+      ],
+      "badge": "New Arrival",
+      "specs": null
+    },
+    {
+      "id": "p14",
+      "title": "Estée Lauder Advanced Night Repair Serum",
+      "slug": "estee-lauder-advanced-night-repair",
+      "category": "beauty",
+      "brand": "Estée Lauder",
+      "price": 98,
+      "originalPrice": 98,
+      "discount": 0,
+      "stock": 55,
+      "sku": "EL-ANR-SRM-50ML",
+      "rating": 4.8,
+      "reviewCount": 4512,
+      "sold": 11200,
+      "isNew": false,
+      "isFeatured": false,
+      "isBestseller": true,
+      "tags": ["serum", "skincare", "anti-aging", "estee-lauder"],
+      "images": [
+        "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=600&q=80",
+        "https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=600&q=80"
+      ],
+      "description": "The iconic serum. Synchronized Recovery Complex II helps skin look visibly younger in just 4 weeks. Reduces the look of lines, wrinkles, and every other visible sign of aging.",
+      "features": [
+        "50ml bottle",
+        "Hyaluronic Acid",
+        "Fragrance-free",
+        "All skin types",
+        "Dermatologist tested"
+      ],
+      "colors": [],
+      "sizes": ["30ml", "50ml", "100ml"],
+      "reviews": [
+        {
+          "id": "r18",
+          "user": "Diana V.",
+          "avatar": "DV",
+          "rating": 5,
+          "title": "Holy grail serum",
+          "comment": "Been using for 3 months. My skin is noticeably smoother, brighter, and firmer. A true staple in my routine.",
+          "date": "2025-06-14",
+          "helpful": 502
+        }
+      ],
+      "badge": "Best Seller",
+      "specs": null
+    },
+    {
+      "id": "p15",
+      "title": "Philips Hue Smart Bulb Starter Kit",
+      "slug": "philips-hue-smart-bulb-starter-kit",
+      "category": "home",
+      "brand": "Philips Hue",
+      "price": 129.99,
+      "originalPrice": 159.99,
+      "discount": 19,
+      "stock": 38,
+      "sku": "PHI-HUE-SK-4BULB",
+      "rating": 4.6,
+      "reviewCount": 2341,
+      "sold": 7200,
+      "isNew": false,
+      "isFeatured": false,
+      "isBestseller": false,
+      "tags": ["smart-home", "lighting", "philips-hue", "alexa"],
+      "images": [
+        "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80"
+      ],
+      "description": "Transform your home with 16 million colors and shades of white light. Works with Alexa, Google Assistant, and Apple HomeKit. Includes 4 A19 bulbs and Hue Bridge.",
+      "features": [
+        "16M colors",
+        "Alexa/Google/Apple compatible",
+        "4 A19 bulbs",
+        "Hue Bridge included",
+        "App controlled"
+      ],
+      "colors": ["White", "Color Ambiance"],
+      "sizes": [],
+      "reviews": [
+        {
+          "id": "r19",
+          "user": "Sam P.",
+          "avatar": "SP",
+          "rating": 5,
+          "title": "Worth every cent",
+          "comment": "Transformed my apartment. Scenes and automations are incredibly useful. App is intuitive.",
+          "date": "2025-05-22",
+          "helpful": 190
+        }
+      ],
+      "badge": null,
+      "specs": null
+    },
+    {
+      "id": "p16",
+      "title": "GoPro HERO12 Black Action Camera",
+      "slug": "gopro-hero12-black",
+      "category": "electronics",
+      "brand": "GoPro",
+      "price": 349.99,
+      "originalPrice": 349.99,
+      "discount": 0,
+      "stock": 28,
+      "sku": "GPR-HERO12-BLK",
+      "rating": 4.7,
+      "reviewCount": 1678,
+      "sold": 4100,
+      "isNew": true,
+      "isFeatured": false,
+      "isBestseller": false,
+      "tags": ["camera", "gopro", "action-camera", "4k", "waterproof"],
+      "images": [
+        "https://images.unsplash.com/photo-1502920917128-1aa500764b1a?w=600&q=80",
+        "https://images.unsplash.com/photo-1617870952348-7524edfb61b7?w=600&q=80"
+      ],
+      "description": "Capture your most epic adventures in stunning 5.3K video with HyperSmooth 6.0 stabilization. Waterproof to 33ft without a housing. Longest battery life ever on a HERO camera.",
+      "features": [
+        "5.3K video",
+        "HyperSmooth 6.0",
+        "27MP photos",
+        "Waterproof 33ft",
+        "GP-Log 1 & 2"
+      ],
+      "colors": ["Black"],
+      "sizes": [],
+      "reviews": [
+        {
+          "id": "r20",
+          "user": "Ryan C.",
+          "avatar": "RC",
+          "rating": 5,
+          "title": "Incredible video quality",
+          "comment": "Took this surfing and mountain biking. Footage is stunning and the stabilization makes everything smooth.",
+          "date": "2025-06-25",
+          "helpful": 223
+        }
+      ],
+      "badge": "New Arrival",
+      "specs": null
+    },
+    {
+      "id": "p17",
+      "title": "Weber Spirit II E-310 Gas Grill",
+      "slug": "weber-spirit-ii-e310-gas-grill",
+      "category": "home",
+      "brand": "Weber",
+      "price": 499,
+      "originalPrice": 599,
+      "discount": 17,
+      "stock": 12,
+      "sku": "WBR-SPIRIT2-E310",
+      "rating": 4.8,
+      "reviewCount": 1234,
+      "sold": 2600,
+      "isNew": false,
+      "isFeatured": false,
+      "isBestseller": false,
+      "tags": ["grill", "bbq", "outdoor", "weber", "gas-grill"],
+      "images": [
+        "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=600&q=80"
+      ],
+      "description": "The Spirit II E-310 features three burners and 529 square inches of cooking space. With the GS4 grilling system and iGrill 3 compatible, it's the ultimate backyard grill.",
+      "features": [
+        "3 burners",
+        "529 sq in cooking space",
+        "GS4 system",
+        "iGrill 3 compatible",
+        "Open cart design"
+      ],
+      "colors": ["Black", "Ivory", "Red"],
+      "sizes": [],
+      "reviews": [
+        {
+          "id": "r21",
+          "user": "Brad H.",
+          "avatar": "BH",
+          "rating": 5,
+          "title": "Best grill I've owned",
+          "comment": "Even heat distribution across all three burners. Assembles in about 2 hours. Makes incredible steaks.",
+          "date": "2025-06-12",
+          "helpful": 176
+        }
+      ],
+      "badge": null,
+      "specs": null
+    },
+    {
+      "id": "p18",
+      "title": "Ray-Ban Aviator Classic Sunglasses",
+      "slug": "ray-ban-aviator-classic-sunglasses",
+      "category": "fashion",
+      "brand": "Ray-Ban",
+      "price": 154,
+      "originalPrice": 154,
+      "discount": 0,
+      "stock": 55,
+      "sku": "RB-3025-001-3F-58",
+      "rating": 4.7,
+      "reviewCount": 4321,
+      "sold": 12000,
+      "isNew": false,
+      "isFeatured": false,
+      "isBestseller": true,
+      "tags": ["sunglasses", "ray-ban", "aviator", "classic"],
+      "images": [
+        "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=600&q=80",
+        "https://images.unsplash.com/photo-1508296695146-257a814070b4?w=600&q=80"
+      ],
+      "description": "The Ray-Ban Aviator Classic is the original aviator sunglass with an iconic silhouette that has defined cool since 1937. Crafted with a lightweight metal frame and classic G-15 lenses.",
+      "features": [
+        "G-15 crystal lenses",
+        "UV400 protection",
+        "Metal frame",
+        "100% UV protection",
+        "Multiple fits"
+      ],
+      "colors": ["Gold/G15", "Silver/G15", "Gunmetal/G15", "Rose Gold"],
+      "sizes": ["55mm", "58mm", "62mm"],
+      "reviews": [
+        {
+          "id": "r22",
+          "user": "Clara J.",
+          "avatar": "CJ",
+          "rating": 5,
+          "title": "Timeless classic",
+          "comment": "Never goes out of style. Incredible quality for the price. My third pair over the years.",
+          "date": "2025-07-03",
+          "helpful": 289
+        }
+      ],
+      "badge": "Best Seller",
+      "specs": null
+    },
+    {
+      "id": "p19",
+      "title": "Vitamix 5200 Professional Blender",
+      "slug": "vitamix-5200-professional-blender",
+      "category": "home",
+      "brand": "Vitamix",
+      "price": 349.95,
+      "originalPrice": 449.95,
+      "discount": 22,
+      "stock": 22,
+      "sku": "VTX-5200-BLK",
+      "rating": 4.9,
+      "reviewCount": 3412,
+      "sold": 7800,
+      "isNew": false,
+      "isFeatured": false,
+      "isBestseller": false,
+      "tags": ["blender", "vitamix", "kitchen", "smoothie"],
+      "images": [
+        "https://images.unsplash.com/photo-1570222094114-d054a817e56b?w=600&q=80"
+      ],
+      "description": "The Vitamix 5200 is the workhorse of commercial kitchens. Its aircraft-grade stainless steel blades can handle anything from hot soups to frozen desserts in seconds.",
+      "features": [
+        "2.0 HP motor",
+        "64oz container",
+        "Variable 10-speed",
+        "Self-cleaning",
+        "7-year warranty"
+      ],
+      "colors": ["Black", "White", "Red"],
+      "sizes": [],
+      "reviews": [
+        {
+          "id": "r23",
+          "user": "Alice T.",
+          "avatar": "AT",
+          "rating": 5,
+          "title": "The only blender you'll ever need",
+          "comment": "8 years and going strong. Makes the smoothest smoothies and soups imaginable. Worth the investment.",
+          "date": "2025-05-18",
+          "helpful": 410
+        }
+      ],
+      "badge": null,
+      "specs": null
+    },
+    {
+      "id": "p20",
+      "title": "Peloton Bike+ Smart Exercise Bike",
+      "slug": "peloton-bike-plus-smart-exercise-bike",
+      "category": "sports",
+      "brand": "Peloton",
+      "price": 1995,
+      "originalPrice": 1995,
+      "discount": 0,
+      "stock": 5,
+      "sku": "PLT-BIKE-PLUS-BLK",
+      "rating": 4.8,
+      "reviewCount": 2109,
+      "sold": 3500,
+      "isNew": false,
+      "isFeatured": true,
+      "isBestseller": false,
+      "tags": ["exercise-bike", "peloton", "fitness", "smart-gym"],
+      "images": [
+        "https://images.unsplash.com/photo-1483721310020-03333e577078?w=600&q=80",
+        "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=600&q=80"
+      ],
+      "description": "The Peloton Bike+ features a 24\" HD rotating touchscreen, Auto Follow resistance, and immersive classes that make every ride feel like the best of your life.",
+      "features": [
+        "24\" rotating HD display",
+        "Auto Follow resistance",
+        "Apple GymKit",
+        "3-piece carbon steel frame",
+        "Rear-facing speakers"
+      ],
+      "colors": ["Black"],
+      "sizes": [],
+      "reviews": [
+        {
+          "id": "r24",
+          "user": "Tara N.",
+          "avatar": "TN",
+          "rating": 5,
+          "title": "Changed my fitness completely",
+          "comment": "Went from never exercising to riding 5x per week. The instructors are motivating and the classes are varied.",
+          "date": "2025-06-18",
+          "helpful": 312
+        }
+      ],
+      "badge": null,
+      "specs": null
+    },
+    {
+      "id": "p21",
+      "title": "Kindle Paperwhite (2024)",
+      "slug": "kindle-paperwhite-2024",
+      "category": "electronics",
+      "brand": "Amazon",
+      "price": 139.99,
+      "originalPrice": 159.99,
+      "discount": 13,
+      "stock": 75,
+      "sku": "AMZ-KPW-2024-16GB",
+      "rating": 4.8,
+      "reviewCount": 9821,
+      "sold": 28000,
+      "isNew": true,
+      "isFeatured": false,
+      "isBestseller": true,
+      "tags": ["kindle", "ereader", "amazon", "reading"],
+      "images": [
+        "https://images.unsplash.com/photo-1553729459-efe14ef6055d?w=600&q=80"
+      ],
+      "description": "The thinnest, lightest Kindle Paperwhite ever. With a 7\" glare-free display, adjustable warm light, and weeks of battery life, it's the best Kindle for avid readers.",
+      "features": [
+        "7\" glare-free display",
+        "300 ppi",
+        "Adjustable warm light",
+        "Weeks of battery",
+        "Waterproof IPX8"
+      ],
+      "colors": ["Black", "Agave", "Denim"],
+      "sizes": ["16GB", "32GB"],
+      "reviews": [
+        {
+          "id": "r25",
+          "user": "Linda O.",
+          "avatar": "LO",
+          "rating": 5,
+          "title": "Read so many more books now",
+          "comment": "I read 3x more books since getting this. The screen is incredible outdoors and the battery lasts forever.",
+          "date": "2025-07-06",
+          "helpful": 634
+        }
+      ],
+      "badge": "Best Seller",
+      "specs": null
+    },
+    {
+      "id": "p22",
+      "title": "Patagonia Better Sweater Fleece Jacket",
+      "slug": "patagonia-better-sweater-fleece-jacket",
+      "category": "fashion",
+      "brand": "Patagonia",
+      "price": 139,
+      "originalPrice": 139,
+      "discount": 0,
+      "stock": 42,
+      "sku": "PTG-BSW-FLC-JKT-CHC-M",
+      "rating": 4.8,
+      "reviewCount": 1892,
+      "sold": 5600,
+      "isNew": false,
+      "isFeatured": false,
+      "isBestseller": false,
+      "tags": ["fleece", "jacket", "patagonia", "outdoor", "sustainable"],
+      "images": [
+        "https://images.unsplash.com/photo-1551698618-1dfe5d97d256?w=600&q=80",
+        "https://images.unsplash.com/photo-1544966503-7cc5ac882d5b?w=600&q=80"
+      ],
+      "description": "Our classic fleece jacket is made with 100% recycled polyester fleece for a sweater-like appearance and feel. Versatile enough to wear as a layer or on its own.",
+      "features": [
+        "100% recycled polyester",
+        "Full-zip",
+        "Sweater-knit face",
+        "Interior zipper pocket",
+        "Offset shoulder seams"
+      ],
+      "colors": ["Charcoal", "Navy", "Forge Grey", "Black"],
+      "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
+      "reviews": [
+        {
+          "id": "r26",
+          "user": "Mark E.",
+          "avatar": "ME",
+          "rating": 5,
+          "title": "Perfect everyday fleece",
+          "comment": "So comfortable and well-made. Warm enough for fall, light enough to layer under a shell in winter.",
+          "date": "2025-06-01",
+          "helpful": 234
+        }
+      ],
+      "badge": null,
+      "specs": null
+    },
+    {
+      "id": "p23",
+      "title": "Theragun Pro Percussive Therapy Device",
+      "slug": "theragun-pro-percussive-therapy",
+      "category": "sports",
+      "brand": "Therabody",
+      "price": 299,
+      "originalPrice": 399,
+      "discount": 25,
+      "stock": 30,
+      "sku": "TGB-PRO-GEN5-BLK",
+      "rating": 4.7,
+      "reviewCount": 1456,
+      "sold": 3900,
+      "isNew": false,
+      "isFeatured": false,
+      "isBestseller": false,
+      "tags": ["massage-gun", "theragun", "recovery", "fitness"],
+      "images": [
+        "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=600&q=80"
+      ],
+      "description": "The professional-grade percussive therapy device used by elite athletes. Features adjustable arm, OLED screen, rotating arm, and 300-minute battery life.",
+      "features": [
+        "5 speeds",
+        "OLED screen",
+        "Bluetooth",
+        "6 attachments",
+        "300-min battery"
+      ],
+      "colors": ["Black", "White"],
+      "sizes": [],
+      "reviews": [
+        {
+          "id": "r27",
+          "user": "Zoe P.",
+          "avatar": "ZP",
+          "rating": 5,
+          "title": "Recovery game changer",
+          "comment": "My muscle soreness is drastically reduced. Use it after every workout. Quieter than expected too.",
+          "date": "2025-06-22",
+          "helpful": 198
+        }
+      ],
+      "badge": null,
+      "specs": null
+    },
+    {
+      "id": "p24",
+      "title": "Herman Miller Aeron Chair",
+      "slug": "herman-miller-aeron-chair",
+      "category": "home",
+      "brand": "Herman Miller",
+      "price": 1395,
+      "originalPrice": 1395,
+      "discount": 0,
+      "stock": 8,
+      "sku": "HM-AERON-C-BLK-FLY",
+      "rating": 4.9,
+      "reviewCount": 3421,
+      "sold": 4800,
+      "isNew": false,
+      "isFeatured": true,
+      "isBestseller": false,
+      "tags": ["office-chair", "ergonomic", "herman-miller", "work-from-home"],
+      "images": [
+        "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=600&q=80",
+        "https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?w=600&q=80"
+      ],
+      "description": "The most iconic ergonomic office chair ever made. With PostureFit SL support, 8Z Pellicle suspension, and fully adjustable everything, it's the gold standard for all-day comfort.",
+      "features": [
+        "PostureFit SL",
+        "8Z Pellicle",
+        "Adjustable lumbar",
+        "Tilt limiter",
+        "12-year warranty"
+      ],
+      "colors": ["Graphite", "Mineral", "Carbon"],
+      "sizes": ["A (Small)", "B (Medium)", "C (Large)"],
+      "reviews": [
+        {
+          "id": "r28",
+          "user": "Peter G.",
+          "avatar": "PG",
+          "rating": 5,
+          "title": "Best investment for WFH",
+          "comment": "Back pain gone after week 1. I sit for 10 hours a day and feel great. It's worth every penny.",
+          "date": "2025-06-16",
+          "helpful": 512
+        }
+      ],
+      "badge": null,
+      "specs": null
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "t1",
+      "name": "Jessica M.",
+      "avatar": "JM",
+      "rating": 5,
+      "text": "NexMart is now my first stop for everything. Fast shipping, great prices, and the product quality always exceeds expectations.",
+      "location": "Austin, TX"
+    },
+    {
+      "id": "t2",
+      "name": "David L.",
+      "avatar": "DL",
+      "rating": 5,
+      "text": "Customer service is exceptional. Had an issue with a delivery and it was resolved within 2 hours. Truly world-class experience.",
+      "location": "New York, NY"
+    },
+    {
+      "id": "t3",
+      "name": "Aisha P.",
+      "avatar": "AP",
+      "rating": 5,
+      "text": "The variety is incredible. I found things here I couldn't find anywhere else. And everything arrived perfectly packaged.",
+      "location": "Chicago, IL"
+    }
+  ],
+  "shippingMethods": [
+    {
+      "id": "standard",
+      "name": "Standard Shipping",
+      "price": 5.99,
+      "eta": "5-7 business days"
+    },
+    {
+      "id": "express",
+      "name": "Express Shipping",
+      "price": 14.99,
+      "eta": "2-3 business days"
+    },
+    {
+      "id": "overnight",
+      "name": "Overnight Shipping",
+      "price": 29.99,
+      "eta": "Next business day"
+    }
+  ],
+  "paymentMethods": [
+    "Visa",
+    "Mastercard",
+    "American Express",
+    "PayPal",
+    "Apple Pay",
+    "Google Pay"
+  ],
+  "faqs": [
+    {
+      "q": "How long does shipping take?",
+      "a": "Standard shipping takes 5-7 business days. Express takes 2-3 days and overnight shipping gets it to you the next business day."
+    },
+    {
+      "q": "What is your return policy?",
+      "a": "We offer 30-day hassle-free returns on all items. Items must be in original condition with tags attached."
+    },
+    {
+      "q": "Do you offer price matching?",
+      "a": "Yes! If you find the same item for less at a competitor, contact us and we'll match the price within 14 days of purchase."
+    }
+  ],
+  "shipping": {
+    "standard": {
+      "name": "Standard Shipping",
+      "days": "5-7 business days",
+      "price": 4.99,
+      "freeOver": 50
+    },
+    "express": {
+      "name": "Express Shipping",
+      "days": "2-3 business days",
+      "price": 12.99,
+      "freeOver": null
+    },
+    "overnight": {
+      "name": "Overnight Shipping",
+      "days": "Next business day",
+      "price": 24.99,
+      "freeOver": null
+    }
+  },
+  "couponCodes": [
+    {
+      "code": "SAVE10",
+      "discount": 10,
+      "type": "percent",
+      "minOrder": 0
+    },
+    {
+      "code": "FIRST20",
+      "discount": 20,
+      "type": "percent",
+      "minOrder": 0
+    },
+    {
+      "code": "FLAT15",
+      "discount": 15,
+      "type": "flat",
+      "minOrder": 50
+    },
+    {
+      "code": "NEXMART25",
+      "discount": 25,
+      "type": "percent",
+      "minOrder": 100
+    }
+  ]
+}
