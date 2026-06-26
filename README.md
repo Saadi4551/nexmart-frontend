@@ -364,3 +364,5 @@ Once your backend is live, the admin can change all of the below **without touch
 | Auth (planned)         | JWT + bcrypt                                 |
 | File uploads (planned) | Multer + Cloudinary or AWS S3                |
 | Deployment             | Vercel (frontend) + Railway/Render (backend) |
+#   n e x m a r t - f r o n t e n d  
+ 
